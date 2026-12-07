@@ -1,6 +1,6 @@
 cask "solvane" do
-  version "3.4.5.1"
-  sha256 "17fb72f8b836c2f7fcd32bbac1bf772add1ebde7f966cdfd1cacefbcdbc8ebb2"
+  version "3.4.6.1"
+  sha256 "6b3566090130fa3621140b4268feecf04cf5773ca9b154b54c1af72dce450bd5"
 
   url "https://github.com/itzmail/vorssaint-utils/releases/download/#{version}/Solvane-#{version.major_minor_patch}.dmg"
   name "Solvane"
